@@ -1,1 +1,17 @@
-The file is the Super Market System. The main language is java. I also Use the MySql in the System. The system is a web based software. If you read this  mean you want the file , you can use that but all the right goes to me . Thank you for your attention. All the neccessary file in the zip. all you need is to download and unzip then you can use the file to do want need to be done.
+﻿# SmartBill — SuperMarket Management System
+
+A console-based Java retail billing and inventory management system developed for **CSE-342 (Advance Programming Lab)** at BUBT.
+
+## Key Features
+- **Object-Oriented Design:** Uses abstraction (`Customer`), interfaces (`Discountable`), inheritance (`RegularCustomer`, `PremiumCustomer`), and runtime/compile-time polymorphism.
+- **Dynamic Discounts:** Automatically applies 5% (Regular) or 15% (Premium) discounts for purchases of 150 Tk or more.
+- **Persistent Inventory:** Loads and updates product stock in real time via `inventory.txt`.
+- **Automated Receipts:** Formats itemized receipts in the console and saves them to timestamped `.txt` files.
+- **Exception Handling:** Safely handles invalid inputs, negative quantities, stock shortages, and file I/O errors.
+
+## How to Run Locally
+1. Ensure **JDK (Java)** is installed.
+2. Compile and run:
+
+    javac SuperMarketSystem.java
+    java SuperMarketSystem
