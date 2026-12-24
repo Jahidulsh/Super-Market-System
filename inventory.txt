@@ -1,0 +1,110 @@
+Rice,60.0,100.0
+Sugar,90.0,50.0
+Salt,40.0,70.0
+Oil,180.0,30.0
+Flour,50.0,100.0
+Lentils,75.0,120.0
+Tea Leaves,25.0,450.0
+Coffee,15.0,600.0
+Wheat,100.0,80.0
+Spices,20.0,200.0
+Pulses,60.0,130.0
+Corn,90.0,60.0
+Oats,40.0,150.0
+Barley,70.0,90.0
+Ragi,80.0,85.0
+Maize,120.0,55.0
+Besan,45.0,110.0
+Coconut Powder,20.0,300.0
+Mustard Seeds,25.0,180.0
+Cumin Seeds,15.0,400.0
+Turmeric Powder,30.0,250.0
+Chili Powder,35.0,220.0
+Black Pepper,10.0,600.0
+Cardamom,5.0,1600.0
+Cloves,8.0,900.0
+Ghee,50.0,700.0
+Butter,40.0,450.0
+Milk Powder,60.0,350.0
+Honey,25.0,500.0
+Vinegar,20.0,100.0
+Soybean,100.0,70.0
+Groundnut,90.0,120.0
+Sesame Seeds,40.0,250.0
+Jaggery,75.0,90.0
+Dry Fruits Mix,20.0,800.0
+Almonds,15.0,1000.0
+Cashews,18.0,950.0
+Raisins,22.0,450.0
+Walnuts,10.0,1200.0
+Peas,80.0,95.0
+Poha,60.0,70.0
+Semolina,50.0,60.0
+Vermicelli,40.0,80.0
+Tamarind,25.0,300.0
+Baking Soda,10.0,200.0
+Yeast,5.0,500.0
+Corn Flour,30.0,100.0
+Arrowroot Powder,15.0,250.0
+Rock Salt,35.0,90.0
+Brown Sugar,45.0,120.0
+Notebook,200.0,40.0
+Pen,500.0,10.0
+Pencil,400.0,5.0
+Eraser,300.0,3.0
+Sharpener,250.0,4.0
+Marker,150.0,25.0
+Highlighter,100.0,30.0
+Stapler,50.0,120.0
+Staples Pack,100.0,20.0
+Scale,200.0,15.0
+Drawing Book,80.0,60.0
+Glue Stick,100.0,25.0
+Tape Roll,75.0,40.0
+Scissors,40.0,100.0
+File Folder,120.0,50.0
+Calculator,30.0,400.0
+Whiteboard Marker,80.0,35.0
+Sketch Pen Set,60.0,120.0
+Clipboard,40.0,90.0
+Duster,50.0,60.0
+LED Bulb,100.0,150.0
+Extension Board,40.0,400.0
+Electric Kettle,25.0,1200.0
+Iron,20.0,1500.0
+Ceiling Fan,30.0,2500.0
+Table Fan,20.0,1800.0
+Tube Light,60.0,300.0
+Socket Plug,200.0,50.0
+Wire Roll,40.0,800.0
+Switch Board,100.0,250.0
+Adapter,60.0,350.0
+Power Bank,25.0,1200.0
+Mobile Charger,70.0,500.0
+Earphones,50.0,700.0
+Headphones,40.0,1500.0
+USB Cable,100.0,150.0
+Torch,57.0,250.0
+Electric Heater,15.0,3000.0
+Inverter,10.0,8000.0
+Battery Pack,25.0,2000.0
+Football,32.0,799.0
+Cricket Bat,30.0,1199.0
+Tennis Racket,25.0,1500.0
+Badminton Racket,35.0,900.0
+Shuttlecock Box,60.0,200.0
+Cricket Ball,50.0,300.0
+Basketball,25.0,1000.0
+Volleyball,30.0,850.0
+Carrom Board,15.0,2000.0
+Chess Board,17.0,600.0
+Table Tennis Set,10.0,2500.0
+Skipping Rope,40.0,150.0
+Gloves,27.0,400.0
+Helmet,25.0,1500.0
+Sports Shoes,40.0,2500.0
+Yoga Mat,26.0,800.0
+Dumbbell Set,15.0,3000.0
+Cycle,3.0,8000.0
+Gaming Console,5.0,40000.0
+Game Controller,15.0,3000.0
