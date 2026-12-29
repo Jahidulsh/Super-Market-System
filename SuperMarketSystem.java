@@ -101,6 +101,7 @@ public class SuperMarketSystem {
 
     // পণ্য কেনার প্রক্রিয়া
     private void makeReceipt() {
+        Map<Product, Double> cart = new LinkedHashMap<>();
         try {
             Utility.line();
             System.out.print("Enter Customer Name: ");
@@ -112,8 +113,6 @@ public class SuperMarketSystem {
 
             // Polymorphism (Runtime) ➤ ভিন্ন Customer object same reference
             customer = (type == 2) ? new PremiumCustomer(name) : new RegularCustomer(name);
-
-            Map<Product, Double> cart = new LinkedHashMap<>();
 
             Utility.line();
             System.out.println("Available Products:");
@@ -136,7 +135,7 @@ public class SuperMarketSystem {
                 double qty = Double.parseDouble(sc.nextLine());
 
                 double cost = p.calculateCost(qty); // Exception Handling
-                cart.put(p, qty);
+                cart.merge(p, qty, Double::sum); // same product twice adds up
                 p.availableQty -= qty;
             }
             if (cart.isEmpty()) {
@@ -146,7 +145,12 @@ public class SuperMarketSystem {
             printBill(cart);
 
         } catch (Exception e) {
-            Utility.error("Error: " + e.getMessage());}
+            // The sale failed, so put the items back into stock
+            for (Map.Entry<Product, Double> item : cart.entrySet()) {
+                item.getKey().availableQty += item.getValue();
+            }
+            Utility.error("Error: " + e.getMessage());
+        }
     }
 
     // বিল প্রিন্ট ➤ Console এবং File Output
