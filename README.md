@@ -1,3 +1,5 @@
+<a href="https://jahidulsh.github.io/#smartbill"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/desk-dark.webp"><img src="docs/desk-light.webp" alt="A receipt printer with an example bill" width="100%"></picture></a>
+
 # SmartBill
 
 A supermarket billing and stock program for the console, written in Java. It sells products from a stock list, applies customer discounts and saves a receipt for every sale.
